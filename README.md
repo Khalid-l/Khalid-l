@@ -7,7 +7,7 @@ I help organizations manage cyber risk and stay compliant. My work covers risk a
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khalid-alfauzan-a98272231/)
 
 ## Open to
-Cybersecurity GRC, risk and compliance roles, plus collaboration on security governance and awareness. The best way to reach me is through LinkedIn.
+Cybersecurity GRC, risk and compliance roles, plus collaboration on security governance and awareness. Reach me at Alfauzankf@gmail.com or on LinkedIn.
 
 ## Freelance services
 Available for independent cybersecurity GRC work:
@@ -16,7 +16,7 @@ Available for independent cybersecurity GRC work:
 - **Third-party risk assessment:** vendor questionnaires, evidence review, risk ratings, follow-up
 - **Also:** NCA ECC and ISO 27001 gap assessments, policy writing, security awareness training
 
-Contact me on [LinkedIn](https://www.linkedin.com/in/khalid-alfauzan-a98272231/) with your scope and timeline.
+Contact me by email at [Alfauzankf@gmail.com](mailto:Alfauzankf@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/khalid-alfauzan-a98272231/) with your scope and timeline.
 
 ## What I do
 - **Risk management:** risk assessments, risk treatment plans, risk registers, risk workshops
