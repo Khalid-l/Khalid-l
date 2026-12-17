@@ -38,7 +38,12 @@ See the full service list at [khalid-l.github.io](https://khalid-l.github.io/). 
 - **GRCP** (GRC Professional), OCEG
 - **GRCA** (GRC Audit), OCEG
 - B.Sc. Computer Science, Majmaah University (2017 - 2022)
-- Training at Tuwaiq Academy: GRC (2025), SQL Server (2025), Business Intelligence and Data Visualization (2023), Metaverse Bootcamp (2023 - 2024)
+- **Tuwaiq Academy training:**
+  - Governance, Risk and Compliance (GRC) fundamentals, 2025
+  - Microsoft SQL Server program, 2024
+  - Metaverse Development Bootcamp, completed 2024
+  - Business Intelligence and Data Visualization (practical), 2023
+  - Certificates of appreciation from Tuwaiq Academy for supporting its programs, 2025
 - OSHA, TVTC (2020)
 
 ## Community
