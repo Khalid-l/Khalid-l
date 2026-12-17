@@ -1,6 +1,6 @@
 # Hi, I'm Khalid AlFauzan
 
-**Cybersecurity GRC Specialist** | Riyadh, Saudi Arabia
+**Cybersecurity GRC Specialist** | Saudi Arabia
 
 I help organizations manage cyber risk and stay compliant. My work covers risk assessments, audits, security policies and awareness training, with a background in application support, data and game development.
 
@@ -48,5 +48,3 @@ Cybersecurity GRC, risk and compliance roles, plus collaboration on security gov
 **Governance, risk and compliance:** NCA ECC, ISO 27001, risk assessment, policy governance, audit coordination
 **Technical:** SQL Server, Oracle SQL Developer, C#, Unity, Python, TensorFlow
 **Soft skills:** clear communication, public speaking, problem solving, adaptability, mentoring
-
-**Languages:** Arabic and English
