@@ -9,6 +9,15 @@ I help organizations manage cyber risk and stay compliant. My work covers risk a
 ## Open to
 Cybersecurity GRC, risk and compliance roles, plus collaboration on security governance and awareness. The best way to reach me is through LinkedIn.
 
+## Freelance services
+Available for independent cybersecurity GRC work:
+- **Audit support:** audit readiness, evidence tracking, auditor liaison, closure of findings
+- **Risk assessment:** risk workshops, risk registers, treatment plans, management summaries
+- **Third-party risk assessment:** vendor questionnaires, evidence review, risk ratings, follow-up
+- **Also:** NCA ECC and ISO 27001 gap assessments, policy writing, security awareness training
+
+Contact me on [LinkedIn](https://www.linkedin.com/in/khalid-alfauzan-a98272231/) with your scope and timeline.
+
 ## What I do
 - **Risk management:** risk assessments, risk treatment plans, risk registers, risk workshops
 - **Compliance:** gap assessments and compliance monitoring against NCA ECC and ISO 27001
